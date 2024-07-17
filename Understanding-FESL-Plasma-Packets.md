@@ -1,10 +1,10 @@
-# Understanding EA Packet Structure
+# Understanding FESL/Plasma Packet Structure
 
-This document provides a detailed explanation of the structure and contents of an EA packet, specifically focusing on the "NuXBL360Login" request.
+This document provides a detailed explanation of the structure and contents of an FESL/Plasma packet, specifically focusing on the "NuXBL360Login" request.
 
 ## Overview
 
-An EA packet is composed of a header and a body. The header contains metadata about the packet, while the body contains key-value pairs that convey the actual data being transmitted.
+An FESL/Plasma packet is composed of a header and a body. The header contains metadata about the packet, while the body contains key-value pairs that convey the actual data being transmitted.
 
 ### Packet Structure
 
