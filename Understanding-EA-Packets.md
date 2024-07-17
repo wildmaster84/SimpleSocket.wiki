@@ -18,8 +18,8 @@ The header is 12 bytes long and is composed of the following fields:
   - `b0`: Multi-packet response
   - `c0`: Single packet request
   - `f0`: Multi-packet request
-- **Ticket ID (3 bytes)**: A unique identifier for the transaction. This ID must match the corresponding response packet.
-- **Size of Packet (1 byte)**: The size of the packet body in bytes.
+- **Transaction ID (3 bytes)**: A unique identifier for the transaction. This ID must match the corresponding response packet.
+- **Size of Packet (4 bytes)**: Size/length indicator is a 4-byte integer, It indicates the size of the entire packet (header + body).
 
 #### 2. Body
 The body contains key-value pairs separated by newline characters (`\x0A`). Each key-value pair ends with a newline character, and the body ends with a null byte (`\x00`).
@@ -82,4 +82,4 @@ Body:
 - The body of the packet always contains the "TXN" key, which specifies the type of transaction being requested.
 - Each key-value pair in the body ends with a newline character (\x0A).
 - The entire packet ends with a null byte (\x00).
-- When responding to a request packet(`c0`) the first byte should be a response(`80`) so be sure to respond accordingly.
+- When responding to a request packet, the first thing you should check is if the packet is too large. If so, then you should use `b0` or `f0` depending on the packet so be sure to respond accordingly.
