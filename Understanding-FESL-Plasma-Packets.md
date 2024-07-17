@@ -39,7 +39,7 @@ Here is an example hex stream for a "NuXBL360Login" request:
 - **Type of Packet**: `61 63 63 74` (acct)
 - **Packet Type**: `c0` (single packet request)
 - **Transaction ID**: `00 00 02`
-- **Size of Packet**: `79` (121 bytes)
+- **Size of Packet**: `00 00 00 79` (121 bytes)
 
 #### Body Breakdown
 ```plaintext
