@@ -33,13 +33,13 @@ Here is an example hex stream for a "NuXBL360Login" request:
 
 #### Header Breakdown
 ```plaintext
-6163634c000000200000079
+61 63 63 74 c0 00 00 02 00 00 00 79
 ```
 
-- **Type of Packet**: `acct`
+- **Type of Packet**: `61 63 63 74` (acct)
 - **Packet Type**: `c0` (single packet request)
 - **Transaction ID**: `00 00 02`
-- **Size of Packet**: `79` bytes
+- **Size of Packet**: `79` (121 bytes)
 
 #### Body Breakdown
 ```plaintext
