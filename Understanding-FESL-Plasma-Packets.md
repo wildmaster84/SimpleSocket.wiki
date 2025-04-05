@@ -22,7 +22,7 @@ The header is 12 bytes long and is composed of the following fields:
 - **Size of Packet (4 bytes)**: Size/length indicator is a 4-byte integer, It indicates the size of the entire packet (header + body).
 
 #### 2. Body
-The body contains key-value pairs separated by newline characters (`\x0A`). Each key-value pair ends with a newline character, and the body ends with a null byte (`\x00`).
+The body contains key-value pairs separated by newline characters (`\x09`). Each key-value pair ends with a newline character, and the body ends with a null byte (`\x00`).
 
 ### Example Packet
 
